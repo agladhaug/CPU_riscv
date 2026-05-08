@@ -1,0 +1,5 @@
+Push your Block diagram + Report here, then delete this file
+
+Notes to self:
+- Simulate ALU,
+- Look at opcode.vh and check if we can incorperate those 

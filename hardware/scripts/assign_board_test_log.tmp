@@ -1,0 +1,9 @@
+The FPGA board with serial 25000226 is now assigned to you.
+Please check the labels to ensure you're working with the right board!
+UART serial port: /dev/ttyU-BOARD1
+PMOD serial port: /dev/ttyU-PMOD5
+Vivado hw_server port: 3133
+Start Vivado hw_server with: hw_server -stcp:localhost:3133
+
+Keep both assign-fpga-board and hw_server open while using the FPGA board!
+Press Ctrl-C to exit.

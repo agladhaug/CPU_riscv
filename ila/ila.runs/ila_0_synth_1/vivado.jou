@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Thu Apr  2 14:44:54 2026
+# Process ID         : 346774
+# Current directory  : /home/tmp/eecs151-afp/fpga-labs-sp26-a-gladhaug/fpga-project-sp26-winning_team_xander_andrea/ila/ila.runs/ila_0_synth_1
+# Command line       : vivado -log ila_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_0.tcl
+# Log file           : /home/tmp/eecs151-afp/fpga-labs-sp26-a-gladhaug/fpga-project-sp26-winning_team_xander_andrea/ila/ila.runs/ila_0_synth_1/ila_0.vds
+# Journal file       : /home/tmp/eecs151-afp/fpga-labs-sp26-a-gladhaug/fpga-project-sp26-winning_team_xander_andrea/ila/ila.runs/ila_0_synth_1/vivado.jou
+# Running On         : c140-13.EECS.Berkeley.EDU
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i9-13900
+# CPU Frequency      : 2000.000 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 32
+# Host memory        : 66800 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 71095 MB
+# Available Virtual  : 66493 MB
+#-----------------------------------------------------------
+source ila_0.tcl -notrace

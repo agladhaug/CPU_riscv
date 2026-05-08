@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Wed Apr  8 18:51:22 2026
+# Process ID         : 1761463
+# Current directory  : /home/tmp/eecs151-afn/fpga-project-sp26-winning_team_xander_andrea/hardware
+# Command line       : vivado
+# Log file           : /home/tmp/eecs151-afn/fpga-project-sp26-winning_team_xander_andrea/hardware/vivado.log
+# Journal file       : /home/tmp/eecs151-afn/fpga-project-sp26-winning_team_xander_andrea/hardware/vivado.jou
+# Running On         : c140-17.EECS.Berkeley.EDU
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i9-13900
+# CPU Frequency      : 2000.000 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 32
+# Host memory        : 66800 MB
+# Swap memory        : 4294 MB
+# Total Virtual      : 71095 MB
+# Available Virtual  : 66226 MB
+#-----------------------------------------------------------
+start_gui
+open_hw_manager
+connect_hw_server -allow_non_jtag
+disconnect_hw_server localhost:3121
+connect_hw_server -allow_non_jtag
